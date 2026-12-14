@@ -39,7 +39,7 @@ def format_duration(seconds: Optional[int]) -> str:
         return f"{h}:{m:02d}:{s:02d}"
     return f"{m}:{s:02d}"
 
-SC_URL_REGEX = re.compile(r'https?://(m.|www.|on.)?soundcloud.com/[^\s]+')
+SC_URL_REGEX = re.compile(r'https?://(m\.|www\.|on\.)?soundcloud\.com/[^\s]+')
 
 
 # ==========================================
